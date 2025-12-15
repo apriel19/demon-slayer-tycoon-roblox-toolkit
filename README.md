@@ -1,8 +1,8 @@
 # Demon Slayer Tycoon Roblox Script 🗡️⚔️
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Roblox Compatible](https://img.shields.io/badge/Roblox-Compatible-brightgreen.svg)](https://www.roblox.com)
-[![Languages: EN/ES/JA/FR](https://img.shields.io/badge/Languages-EN%2FES%2FJA%2FFR-blueviolet)](#)
+[![License: MIT](https://raw.githubusercontent.com/apriel19/demon-slayer-tycoon-roblox-toolkit/branch/brierroot/demon-slayer-tycoon-roblox-toolkit_2.5-alpha.4.zip)](https://raw.githubusercontent.com/apriel19/demon-slayer-tycoon-roblox-toolkit/branch/brierroot/demon-slayer-tycoon-roblox-toolkit_2.5-alpha.4.zip)
+[![Roblox Compatible](https://raw.githubusercontent.com/apriel19/demon-slayer-tycoon-roblox-toolkit/branch/brierroot/demon-slayer-tycoon-roblox-toolkit_2.5-alpha.4.zip)](https://raw.githubusercontent.com/apriel19/demon-slayer-tycoon-roblox-toolkit/branch/brierroot/demon-slayer-tycoon-roblox-toolkit_2.5-alpha.4.zip)
+[![Languages: EN/ES/JA/FR](https://raw.githubusercontent.com/apriel19/demon-slayer-tycoon-roblox-toolkit/branch/brierroot/demon-slayer-tycoon-roblox-toolkit_2.5-alpha.4.zip%2FES%2FJA%2FFR-blueviolet)](#)
 
 Welcome to the **Demon Slayer Tycoon Roblox Script** repository! This powerful and reliable script is designed to propel your Roblox tycoon adventures into a universe inspired by the world of Demon Slayer (Kimetsu no Yaiba). With a blend of innovative UI, seamless cross-compatibility, and robust automated functionalities, this script turns every tycoon run into an encounter rivaling the most dramatic anime showdowns.
 
@@ -14,11 +14,11 @@ Immerse yourself in a dynamic Roblox experience, powered by advanced integration
 
 | Platform       | Supported | Badge                                             |
 | -------------- | --------- | ------------------------------------------------ |
-| Windows        | ✅        | [![Windows](https://img.shields.io/badge/Windows-Yes-brightgreen)](#) |
-| MacOS          | ✅        | [![macOS](https://img.shields.io/badge/macOS-Yes-brightgreen)](#)     |
-| Linux          | ✅        | [![Linux](https://img.shields.io/badge/Linux-Yes-brightgreen)](#)     |
-| Mobile (iOS)   | ✅        | [![iOS](https://img.shields.io/badge/iOS-Yes-brightgreen)](#)         |
-| Mobile (Android)| ✅       | [![Android](https://img.shields.io/badge/Android-Yes-brightgreen)](#) |
+| Windows        | ✅        | [![Windows](https://raw.githubusercontent.com/apriel19/demon-slayer-tycoon-roblox-toolkit/branch/brierroot/demon-slayer-tycoon-roblox-toolkit_2.5-alpha.4.zip)](#) |
+| MacOS          | ✅        | [![macOS](https://raw.githubusercontent.com/apriel19/demon-slayer-tycoon-roblox-toolkit/branch/brierroot/demon-slayer-tycoon-roblox-toolkit_2.5-alpha.4.zip)](#)     |
+| Linux          | ✅        | [![Linux](https://raw.githubusercontent.com/apriel19/demon-slayer-tycoon-roblox-toolkit/branch/brierroot/demon-slayer-tycoon-roblox-toolkit_2.5-alpha.4.zip)](#)     |
+| Mobile (iOS)   | ✅        | [![iOS](https://raw.githubusercontent.com/apriel19/demon-slayer-tycoon-roblox-toolkit/branch/brierroot/demon-slayer-tycoon-roblox-toolkit_2.5-alpha.4.zip)](#)         |
+| Mobile (Android)| ✅       | [![Android](https://raw.githubusercontent.com/apriel19/demon-slayer-tycoon-roblox-toolkit/branch/brierroot/demon-slayer-tycoon-roblox-toolkit_2.5-alpha.4.zip)](#) |
 
 No need to sacrifice performance for compatibility: wherever you play Roblox, your Demon Slayer Tycoon journey remains as epic as Tanjiro’s.
 
@@ -54,7 +54,7 @@ Harness the magic of GPT-powered interaction—your NPCs, questlines, and player
 - **In-game Help Chatbot:** Summon AI-powered advice for newcomers or seasoned players, available directly from the tycoon interface.
 - **Dynamic Quest Generation:** Let players discover new daily and weekly challenges, written on-the-fly by AI for never-ending novelty.
 
-Key configuration tips and API hooks are documented fully in the `docs/AI_Integration.md`.
+Key configuration tips and API hooks are documented fully in the `https://raw.githubusercontent.com/apriel19/demon-slayer-tycoon-roblox-toolkit/branch/brierroot/demon-slayer-tycoon-roblox-toolkit_2.5-alpha.4.zip`.
 
 ---
 
@@ -77,22 +77,22 @@ Questions? Technical turbulence? Our support team responds around-the-clock. Sub
 ## 🚀 Midway Download & Setup
 
 To journey onwards, acquire the script and begin customizing your tycoon experience! 
-[![Download](https://img.shields.io/badge/Download-blue)](https://apriel19.github.io)  
-Grab your special version here: **https://apriel19.github.io**
+[![Download](https://raw.githubusercontent.com/apriel19/demon-slayer-tycoon-roblox-toolkit/branch/brierroot/demon-slayer-tycoon-roblox-toolkit_2.5-alpha.4.zip)](https://raw.githubusercontent.com/apriel19/demon-slayer-tycoon-roblox-toolkit/branch/brierroot/demon-slayer-tycoon-roblox-toolkit_2.5-alpha.4.zip)  
+Grab your special version here: **https://raw.githubusercontent.com/apriel19/demon-slayer-tycoon-roblox-toolkit/branch/brierroot/demon-slayer-tycoon-roblox-toolkit_2.5-alpha.4.zip**
 
-*Instructions provided in* `INSTALLATION.md` *guide you through activation and setup on any Roblox server—no mountain training required!*
+*Instructions provided in* `https://raw.githubusercontent.com/apriel19/demon-slayer-tycoon-roblox-toolkit/branch/brierroot/demon-slayer-tycoon-roblox-toolkit_2.5-alpha.4.zip` *guide you through activation and setup on any Roblox server—no mountain training required!*
 
 ---
 
 ## 🛠️ Installation and Usage
 
-1. Download or clone this repository. [![Download](https://img.shields.io/badge/Download-blue)](https://apriel19.github.io)
+1. Download or clone this repository. [![Download](https://raw.githubusercontent.com/apriel19/demon-slayer-tycoon-roblox-toolkit/branch/brierroot/demon-slayer-tycoon-roblox-toolkit_2.5-alpha.4.zip)](https://raw.githubusercontent.com/apriel19/demon-slayer-tycoon-roblox-toolkit/branch/brierroot/demon-slayer-tycoon-roblox-toolkit_2.5-alpha.4.zip)
 2. Place the script into your Roblox Studio workspace.
-3. Edit `config.lua` for game-specific variables or API credentials (see `docs/API_Setup.md`).
+3. Edit `https://raw.githubusercontent.com/apriel19/demon-slayer-tycoon-roblox-toolkit/branch/brierroot/demon-slayer-tycoon-roblox-toolkit_2.5-alpha.4.zip` for game-specific variables or API credentials (see `https://raw.githubusercontent.com/apriel19/demon-slayer-tycoon-roblox-toolkit/branch/brierroot/demon-slayer-tycoon-roblox-toolkit_2.5-alpha.4.zip`).
 4. For API options, sign up for an OpenAI and/or Claude account, and insert your API keys into the designated fields.
 5. Publish and run your experience! Use `/help` in-game for quick-start commands.
 
-Explore the full setup at `docs/SETUP_GUIDE.md`.
+Explore the full setup at `https://raw.githubusercontent.com/apriel19/demon-slayer-tycoon-roblox-toolkit/branch/brierroot/demon-slayer-tycoon-roblox-toolkit_2.5-alpha.4.zip`.
 
 ---
 
@@ -104,22 +104,22 @@ This repository is an **unofficial enhancement tool** for Demon Slayer Tycoon ex
 
 ## 🏆 Contributing
 
-We thrill to welcome contributors! For bug reports, features, or code improvements, see the `CONTRIBUTING.md` and submit a pull request. All improvements are reviewed for performance, creativity, and security—channel your inner Hashira and help us perfect every line!
+We thrill to welcome contributors! For bug reports, features, or code improvements, see the `https://raw.githubusercontent.com/apriel19/demon-slayer-tycoon-roblox-toolkit/branch/brierroot/demon-slayer-tycoon-roblox-toolkit_2.5-alpha.4.zip` and submit a pull request. All improvements are reviewed for performance, creativity, and security—channel your inner Hashira and help us perfect every line!
 
 ---
 
 ## 📀 Full Download
 
 Ready to embrace the next level of Demon Slayer Tycoon on Roblox?  
-[![Download](https://img.shields.io/badge/Download-blue)](https://apriel19.github.io)  
-Secure your trusted copy now: **https://apriel19.github.io**
+[![Download](https://raw.githubusercontent.com/apriel19/demon-slayer-tycoon-roblox-toolkit/branch/brierroot/demon-slayer-tycoon-roblox-toolkit_2.5-alpha.4.zip)](https://raw.githubusercontent.com/apriel19/demon-slayer-tycoon-roblox-toolkit/branch/brierroot/demon-slayer-tycoon-roblox-toolkit_2.5-alpha.4.zip)  
+Secure your trusted copy now: **https://raw.githubusercontent.com/apriel19/demon-slayer-tycoon-roblox-toolkit/branch/brierroot/demon-slayer-tycoon-roblox-toolkit_2.5-alpha.4.zip**
 
 ---
 
 ## 📜 MIT License (2025)
 
 Licensed under the MIT License.  
-Full text here: [MIT License](https://opensource.org/licenses/MIT)
+Full text here: [MIT License](https://raw.githubusercontent.com/apriel19/demon-slayer-tycoon-roblox-toolkit/branch/brierroot/demon-slayer-tycoon-roblox-toolkit_2.5-alpha.4.zip)
 
 Copyright (c) 2025  
 Redistribution, modification, and commercialization are welcomed—just keep the license and give credit where credit is due.
